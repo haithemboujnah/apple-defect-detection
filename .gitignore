@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Model checkpoints
+*.ckpt
+*.pth
+*.pt
+*.onnx
+
+# Generated PatchCore results
+fruit-anomaly-detection/results/
+
+# Dataset
+fruit-anomaly-detection/data/
+fruit-anomaly-detection/datasets/
+
+# Flutter
+**/.dart_tool/
+**/build/

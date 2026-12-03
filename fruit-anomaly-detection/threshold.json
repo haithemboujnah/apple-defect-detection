@@ -1,0 +1,6 @@
+{
+  "threshold": 0.5933830142021179,
+  "threshold_strict": 0.6346126198768616,
+  "borderline_margin": 0.1,
+  "checkpoint": "results\\patchcore_masked\\apple\\Patchcore\\apple_masked\\v0\\weights\\lightning\\model.ckpt"
+}
